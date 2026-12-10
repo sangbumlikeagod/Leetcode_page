@@ -1,7 +1,6 @@
 class Solution:
     def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:
         n = len(nums)
-        m = max(nums)
         keyset = {
 
         }

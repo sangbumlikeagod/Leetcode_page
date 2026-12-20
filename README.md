@@ -401,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0146-lru-cache) |
 | [0266-palindrome-permutation](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0266-palindrome-permutation) |
 | [0291-word-pattern-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0291-word-pattern-ii) |
@@ -681,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0076-minimum-window-substring) |
 | [0594-longest-harmonious-subsequence](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0594-longest-harmonious-subsequence) |
 | [0867-new-21-game](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0867-new-21-game) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
@@ -1253,6 +1255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0097-interleaving-string) |
 | [0266-palindrome-permutation](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0266-palindrome-permutation) |
 | [0291-word-pattern-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0291-word-pattern-ii) |

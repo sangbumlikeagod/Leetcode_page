@@ -1199,6 +1199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0407-trapping-rain-water-ii) |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 | [0794-swim-in-rising-water](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0794-swim-in-rising-water) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -1658,6 +1659,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0301-remove-invalid-parentheses) |
 | [0407-trapping-rain-water-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0407-trapping-rain-water-ii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 | [0787-sliding-puzzle](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0787-sliding-puzzle) |
 | [0794-swim-in-rising-water](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0794-swim-in-rising-water) |
 | [0854-making-a-large-island](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0854-making-a-large-island) |
@@ -1711,6 +1713,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 | [1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2711-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/2711-minimum-time-to-visit-a-cell-in-a-grid) |
@@ -1730,6 +1733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0337-house-robber-iii) |
 | [0386-lexicographical-numbers](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0386-lexicographical-numbers) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 | [0794-swim-in-rising-water](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0794-swim-in-rising-water) |
 | [0854-making-a-large-island](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0854-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -2083,6 +2087,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/2977-minimum-cost-to-convert-string-ii) |
@@ -2159,4 +2164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->

@@ -867,6 +867,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0278-first-bad-version) |
 | [0456-132-pattern](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0456-132-pattern) |
 | [0611-valid-triangle-number](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0611-valid-triangle-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -1805,6 +1806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0277-find-the-celebrity](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0277-find-the-celebrity) |
+| [0278-first-bad-version](https://github.com/sangbumlikeagod/Leetcode_page/tree/master/0278-first-bad-version) |
 ## Tree
 |  |
 | ------- |
